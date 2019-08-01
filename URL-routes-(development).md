@@ -23,6 +23,8 @@ params:
 
 Specifying a dataset modifies the breadcrumbs so that you can get to timeline mode showing the dataset with the bin selected.
 
+(Navigating to a tag timeline would be done by clicking on a displayed tag)
+
 #### Image mode
 
 endpoint: `/image`
