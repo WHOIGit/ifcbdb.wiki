@@ -56,6 +56,6 @@ Legacy | New
 
 Legacy | New | Supported params
 --- | --- | ---
-`/mvco/IFCB5_2017_165_123456.adc` | `/data/IFCB5_2017_165_123456.adc` | extensions: adc, hdr, roi, zip
+`/mvco/IFCB5_2017_165_123456.adc` | `/data/IFCB5_2017_165_123456.adc` | extensions: adc, hdr, roi, zip, csv
 `/mvco/IFCB5_2017_165_123456_01234.png` | `/data/IFCB5_2017_165_123456_01234.png` | extensions: png, jpg
 `/mvco/D20190101T123456_IFCB010_features.csv` | `/data/D20190101T123456_IFCB010_features.csv` | products: features, blobs, class_scores
