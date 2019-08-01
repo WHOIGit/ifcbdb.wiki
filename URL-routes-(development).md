@@ -52,10 +52,10 @@ Legacy | New
 `/mvco/D20190101T123456_IFCB010.html` | `/bin?bin=D20190101T123456_IFCB010&dataset=mvco`
 `/mvco/IFCB1_2012_167_214238_01963.html` | `/image?bin=IFCB1_2012_167_214238&image=1963&dataset=mvco`
 
-#### Direct download
+#### Direct access in various formats
 
 Legacy | New | Supported params
 --- | --- | ---
-`/mvco/IFCB5_2017_165_123456.adc` | `/download/IFCB5_2017_165_123456.adc` | extensions: adc, hdr, roi, zip
-`/mvco/IFCB5_2017_165_123456_01234.png` | `/download/IFCB5_2017_165_123456_01234.png` | extensions: png, jpg
-`/mvco/D20190101T123456_IFCB010_features.csv` | `/download/D20190101T123456_IFCB010_features.csv` | products: features, blobs, class_scores
+`/mvco/IFCB5_2017_165_123456.adc` | `/data/IFCB5_2017_165_123456.adc` | extensions: adc, hdr, roi, zip
+`/mvco/IFCB5_2017_165_123456_01234.png` | `/data/IFCB5_2017_165_123456_01234.png` | extensions: png, jpg
+`/mvco/D20190101T123456_IFCB010_features.csv` | `/data/D20190101T123456_IFCB010_features.csv` | products: features, blobs, class_scores
