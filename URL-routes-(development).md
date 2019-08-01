@@ -40,10 +40,22 @@ Specifying a dataset modifies the breadcrumbs so that navigating back to the bin
 
 ## Legacy routes
 
+#### Pages with UI
+
+All work with new-style `IFCB...` bin IDs and new-style `D...` bin IDs
+
 Legacy | New
 --- | ---
 `/mvco` | `/timeline?dataset=mvco`
 `/mvco/dashboard/http://ifcb-data.whoi.edu/mvco/IFCB1_2012_167_214238` | `/timeline?dataset=mvco&bin=IFCB1_2012_167_214238`
 `/mvco:tag1:tag2` | `/timeline?dataset=mvco&tags=tag1,tag2`
-`/mvco/IFCB5_2017_165_123456.html` | `/bin?bin=IFCB5_2017_165_123456&dataset=mvco`
+`/mvco/D20190101T123456_IFCB010.html` | `/bin?bin=D20190101T123456_IFCB010&dataset=mvco`
 `/mvco/IFCB1_2012_167_214238_01963.html` | `/image?bin=IFCB1_2012_167_214238&image=1963&dataset=mvco`
+
+#### Direct download
+
+Legacy | New | Supported params
+--- | --- | ---
+`/mvco/IFCB5_2017_165_123456.adc` | `/download/IFCB5_2017_165_123456.adc` | extensions: adc, hdr, roi, zip
+`/mvco/IFCB5_2017_165_123456_01234.png` | `/download/IFCB5_2017_165_123456_01234.png` | extensions: png, jpg
+`/mvco/D20190101T123456_IFCB010_features.csv` | `/download/D20190101T123456_IFCB010_features.csv` | products: features, blobs, class_scores
