@@ -1,3 +1,5 @@
+## Proposed URL routes
+
 #### Timeline mode
 
 endpoint: `/timeline`
@@ -35,3 +37,13 @@ params:
 * `dataset` = dataset name (optional)
 
 Specifying a dataset modifies the breadcrumbs so that navigating back to the bin goes to `/bin?bin=xxx&dataset=yyy`
+
+## Legacy routes
+
+Legacy | New
+--- | ---
+`/mvco` | `/timeline?dataset=mvco`
+`/mvco/dashboard/http://ifcb-data.whoi.edu/mvco/IFCB1_2012_167_214238` | `/timeline?dataset=mvco&bin=IFCB1_2012_167_214238`
+`/mvco:tag1:tag2` | `/timeline?dataset=mvco&tags=tag1,tag2`
+`/mvco/IFCB5_2017_165_123456.html` | `/bin?bin=IFCB5_2017_165_123456&dataset=mvco`
+`/mvco/IFCB1_2012_167_214238_01963.html` | `/image?bin=IFCB1_2012_167_214238&image=1963&dataset=mvco`
