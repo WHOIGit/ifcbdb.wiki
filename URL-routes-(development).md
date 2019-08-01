@@ -54,6 +54,8 @@ Legacy | New
 
 #### Direct access in various formats
 
+The `/data` endpoint accepts what look like filenames and provides access to that data with the correct MIME type. These look more like legacy URLs so that downloading the file will result in a reasonable filename.
+
 Legacy | New | Supported params
 --- | --- | ---
 `/mvco/IFCB5_2017_165_123456.adc` | `/data/IFCB5_2017_165_123456.adc` | extensions: adc, hdr, roi, zip, csv
