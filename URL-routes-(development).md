@@ -46,7 +46,7 @@ Specifying a dataset modifies the breadcrumbs so that navigating back to the bin
 
 #### Pages with UI
 
-All work with new-style `IFCB...` bin IDs and new-style `D...` bin IDs
+All work with old-style `IFCB...` bin IDs and new-style `D...` bin IDs
 
 Legacy | New
 --- | ---
