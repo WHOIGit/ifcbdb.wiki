@@ -28,6 +28,8 @@ Specifying a dataset modifies the breadcrumbs so that you can get to timeline mo
 
 (Navigating to a tag timeline would be done by clicking on a displayed tag)
 
+(Navigating to an instrument timeline would be done by clicking on the instrument name e.g., IFCB12)
+
 #### Image mode
 
 endpoint: `/image`
