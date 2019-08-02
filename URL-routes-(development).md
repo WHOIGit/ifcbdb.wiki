@@ -8,6 +8,7 @@ params:
 * `dataset` = name of dataset
 * `tags` = comma-delimited list of tag names (case insensitive)
 * `bin` = id of bin
+* `instrument` = instrument number
 
 All parameters optional.
 
@@ -35,8 +36,9 @@ params:
 * `bin` = id of bin (required)
 * `image` = ROI number (required)
 * `dataset` = dataset name (optional)
+* `instrument` = instrument number (optional)
 
-Specifying a dataset modifies the breadcrumbs so that navigating back to the bin goes to `/bin?bin=xxx&dataset=yyy`
+Specifying a dataset modifies the breadcrumbs so that navigating back to the bin goes to `/bin?bin=xxx&dataset=yyy`; same thing with instrument.
 
 ## Legacy routes
 
