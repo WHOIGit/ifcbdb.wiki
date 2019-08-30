@@ -13,6 +13,7 @@
 * User management
 * Access to raw data / products
 * Configuration of datasets including data and product directories
+* Basic qa/qc during accession
 
 #### New features
 
@@ -28,7 +29,6 @@
 * Mobile-friendly for use on phones and tablets
 * Supports selected "legacy" URLs for backwards compatibility
 * Full metadata extraction during accession including ml_analyzed
-* Basic qa/qc during accession
 * Bulk metadata import including
   * lat/lon/depth
   * tags and comments
