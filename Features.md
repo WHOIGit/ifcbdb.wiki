@@ -43,3 +43,5 @@
 * Showing cruise tracks and other geospatial information on the geo search map
 * Laptop install and offline mapping
 * Transferring data from live instrument
+* Import/export
+* Import from old version of dashboard
