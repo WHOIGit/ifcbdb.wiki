@@ -11,6 +11,7 @@
 * Plotting
 * Skipping / unskipping
 * User management
+* Access to raw data / products
 
 #### New features
 
