@@ -8,7 +8,7 @@
 * Display of blobs/outlines
 * Metrics
 * Tags/comments
-* Plotting
+* Plotting including plotting features
 * Skipping / unskipping
 * User management
 * Access to raw data / products
@@ -29,3 +29,4 @@
 * Bulk metadata import including
   * lat/lon/depth
   * tags and comments
+  * corrected timestamps
