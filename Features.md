@@ -1,6 +1,6 @@
 ### IFCB dashboard features as of 8/30/2019
 
-#### Features of existing dashboard
+#### Features of existing dashboard that the new dashboard implements
 
 * Timeline view
 * Mosaics
@@ -9,6 +9,8 @@
 * Metrics
 * Tags/comments
 * Plotting
+* Skipping / unskipping
+* User management
 
 #### New features
 
@@ -23,3 +25,6 @@
   * humidity
 * Filter timeline by dataset, tags, instrument
 * Full metadata extraction during accession including ml_analyzed
+* Bulk metadata import including
+  * lat/lon/depth
+  * tags and comments
