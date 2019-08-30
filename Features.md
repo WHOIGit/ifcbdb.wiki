@@ -35,3 +35,11 @@
   * corrected timestamps
 * Faster mosaics
 * User feedback showing progress during accession
+* Configuring instrument connection parameters including IP address, share name, and password
+
+#### Planned features
+
+* Web-based upload of bulk metadata CSVs
+* Showing cruise tracks and other geospatial information on the geo search map
+* Laptop install and offline mapping
+* Transferring data from live instrument
