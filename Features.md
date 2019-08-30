@@ -36,6 +36,7 @@
 * Faster mosaics
 * User feedback showing progress during accession
 * Configuring instrument connection parameters including IP address, share name, and password
+* Installed using Docker
 
 #### Planned features
 
