@@ -1,1 +1,25 @@
-IFCB dashboard features as of 8/30/2019
+### IFCB dashboard features as of 8/30/2019
+
+#### Features of existing dashboard
+
+* Timeline view
+* Mosaics
+* Image page
+* Display of blobs/outlines
+* Metrics
+* Tags/comments
+* Plotting
+
+#### New features
+
+* Geospatial search
+* Share links without having to copy them from the address bar
+* Supports selected "legacy" URLs for backwards compatibility
+* Timeline supports resolutions other than day, and metrics other than data volume
+  * ml_analyzed
+  * number of images
+  * number of triggers
+  * temperature
+  * humidity
+* Filter timeline by dataset, tags, instrument
+* Full metadata extraction during accession including ml_analyzed
