@@ -12,6 +12,7 @@
 * Skipping / unskipping
 * User management
 * Access to raw data / products
+* Configuration of datasets including data and product directories
 
 #### New features
 
@@ -33,3 +34,4 @@
   * tags and comments
   * corrected timestamps
 * Faster mosaics
+* User feedback showing progress during accession
