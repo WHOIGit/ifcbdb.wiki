@@ -15,7 +15,7 @@
 
 #### New features
 
-* Geospatial search
+* Geospatial search and mapping
 * Share links without having to copy them from the address bar
 * Supports selected "legacy" URLs for backwards compatibility
 * Timeline supports resolutions other than day, and metrics other than data volume
