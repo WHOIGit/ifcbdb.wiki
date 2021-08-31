@@ -1,3 +1,3 @@
 Welcome to the ifcbdb wiki!
 
-*[[User guide]]
+*[[IFCB dashboard User guide]]
